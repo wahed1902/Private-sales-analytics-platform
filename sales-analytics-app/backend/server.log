@@ -1,0 +1,26 @@
+[dotenv@17.0.1] injecting env (2) from .env – [tip] encrypt with dotenvx: https://dotenvx.com
+🚀 Enhanced server running on http://127.0.0.1:3001
+✅ All Phase 1, 2, and 3 features loaded!
+=== INVENTORY REQUEST START ===
+Request body: {
+  product_name: 'Wireless Mouse',
+  category: 'Electronics',
+  quantity: 30,
+  unit_price: 8.99,
+  cost_price: 6.99,
+  minimum_stock: 10,
+  supplier: 'TechSupply Corp\t',
+  description: ''
+}
+Processed fields: {
+  product_name: 'Wireless Mouse',
+  category: 'Electronics',
+  quantity: 30,
+  unit_price: 8.99,
+  minimum_stock: 10,
+  supplier: 'TechSupply Corp\t',
+  description: ''
+}
+User info: { user: 'admin', role: 'administrator', id: 1 }
+=== INVENTORY REQUEST END ===
+New inventory item created successfully with ID: 519
